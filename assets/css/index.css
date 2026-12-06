@@ -1,0 +1,55 @@
+    :root {
+      color-scheme: light;
+      --ink: #002c58;
+      --muted: #60738a;
+      --green: #0b4b86;
+      --green-dark: #031e3a;
+      --lime: #ffd200;
+      --paper: #f5f5f0;
+      --white: #fff;
+      --line: #dfe5ec;
+    }
+
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; display: flex; flex-direction: column; margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.5 "Segoe UI", Arial, sans-serif; }
+    a { color: inherit; }
+    .wrap { width: min(1050px, calc(100% - 48px)); margin-inline: auto; }
+    .topbar { background: var(--white); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-size: 22px; font-weight: 800; letter-spacing: -1px; text-decoration: none; }
+    .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; color: var(--green-dark); background: var(--lime); border-radius: 12px; font-size: 20px; }
+    main { flex: 1; }
+    .hero { position: relative; overflow: hidden; padding: 72px 0 64px; color: var(--white); background: var(--green-dark); }
+    .hero::after { position: absolute; top: -240px; right: -40px; width: 570px; height: 570px; border: 1px solid rgba(215,237,159,.2); border-radius: 50%; box-shadow: 0 0 0 50px rgba(215,237,159,.035), 0 0 0 110px rgba(215,237,159,.025); content: ""; pointer-events: none; }
+    .hero-content { position: relative; z-index: 1; max-width: 700px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--lime); font-size: 11px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; }
+    .dot { width: 7px; height: 7px; background: var(--lime); border-radius: 50%; }
+    h1 { margin: 17px 0 14px; font-size: clamp(42px, 6vw, 66px); line-height: 1.03; letter-spacing: -3px; }
+    h1 span { color: var(--lime); }
+    .hero p { max-width: 550px; margin: 0; color: #d6e2dc; font-size: 16px; }
+    .pages { padding: 46px 0 62px; }
+    .section-heading { margin-bottom: 22px; }
+    .kicker { color: var(--green); font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; }
+    h2 { margin: 6px 0 0; font-size: 28px; letter-spacing: -1px; }
+    .page-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; }
+    .page-card { display: flex; min-height: 205px; flex-direction: column; align-items: flex-start; padding: 24px; background: var(--white); border: 1px solid var(--line); border-radius: 16px; text-decoration: none; transition: border-color .15s, transform .15s, box-shadow .15s; }
+    .page-card:hover { border-color: #b8cdb8; box-shadow: 0 14px 35px rgba(30,55,46,.08); transform: translateY(-2px); }
+    .card-icon { display: grid; width: 43px; height: 43px; place-items: center; color: var(--green-dark); background: #edf3f8; border-radius: 13px; font-size: 21px; }
+    .page-card h3 { margin: 17px 0 5px; font-size: 19px; letter-spacing: -.5px; }
+    .page-card p { margin: 0; color: var(--muted); font-size: 13px; }
+    .card-cta { margin-top: auto; padding-top: 16px; color: var(--green); font-size: 12px; font-weight: 800; }
+    .page-card:focus-visible { outline: 3px solid #b5d77b; outline-offset: 3px; }
+    footer { padding: 23px 0; color: #dce7e1; background: var(--green-dark); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .footer-inner p { margin: 0; color: #b8cbc1; font-size: 11px; }
+    @media (max-width: 620px) {
+      .wrap { width: calc(100% - 32px); }
+      .nav { min-height: 66px; }
+      .hero { padding: 54px 0 48px; }
+      .hero::after { right: -360px; }
+      .page-grid { grid-template-columns: 1fr; }
+      .page-card { min-height: 185px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  

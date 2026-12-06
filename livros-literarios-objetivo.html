@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Confira os livros literários indicados pela Escola Objetivo Uberaba por segmento e série.">
+  <title>Livros literários · Escola Objetivo Uberaba</title>
+    <link rel="stylesheet" href="assets/css/livros-literarios-objetivo.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Lista da turma — início"><span class="brand-mark" aria-hidden="true">✓</span>lista da turma</a>
+      <a class="nav-link" href="index.html">← Voltar às listas escolares</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-content">
+        <div class="eyebrow"><span class="dot"></span>Escola Objetivo Uberaba</div>
+        <h1>Histórias para<br><span>imaginar e descobrir.</span></h1>
+        <p>Confira os livros de literatura indicados por segmento e série e encontre cada título para preparar a leitura em família.</p>
+      </div>
+    </section>
+
+    <section class="book-section">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <div class="kicker">Lista de literatura · 2027</div>
+            <h2>Livros indicados.</h2>
+          </div>
+          <p>Escola Objetivo Uberaba · Lista literária de 2027. Selecione o segmento e a série para consultar os livros indicados.</p>
+        </div>
+        <div class="catalog-heading">
+          <span>Escola Objetivo Uberaba</span>
+          <strong>Listas literárias · 2027</strong>
+        </div>
+        <div class="catalog-filters" aria-label="Filtros do catálogo de livros">
+          <div class="filter-field">
+            <span class="filter-label">Segmento</span>
+            <div class="filter-buttons" id="level-buttons" role="group" aria-label="Segmento escolar"></div>
+          </div>
+          <div class="filter-field">
+            <span class="filter-label">Série</span>
+            <div class="filter-buttons grade-buttons" id="grade-buttons" role="group" aria-label="Série escolar"></div>
+          </div>
+        </div>
+        <div class="grade-label" id="grade-label"><span aria-hidden="true">✦</span></div>
+        <div class="books" id="book-list" aria-live="polite"></div>
+        <aside class="notice">
+          <span aria-hidden="true">ⓘ</span>
+          <span><strong>Transparência:</strong> alguns links podem ser de associados da Amazon. Se você comprar por eles, podemos receber uma comissão, sem custo extra para você. Os links adicionados pelo formulário ficam salvos apenas neste navegador.</span>
+        </aside>
+        <a class="back-link" href="index.html">← Voltar para as listas de materiais</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="footer-brand" href="index.html">lista da turma</a>
+      <p>Livros indicados para incentivar a imaginação e o gosto pela leitura.</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="link-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <form class="modal" id="link-form">
+      <div class="modal-top">
+        <div>
+          <h2 id="modal-title">Adicionar link da Amazon</h2>
+          <p class="modal-intro" id="modal-book-title"></p>
+        </div>
+        <button class="close-button" id="close-modal" type="button" aria-label="Fechar">×</button>
+      </div>
+      <label for="amazon-url">Link associado do livro</label>
+      <input id="amazon-url" type="url" inputmode="url" placeholder="https://www.amazon.com.br/..." required>
+      <p class="modal-help">Cole o link associado completo do livro na Amazon Brasil.</p>
+      <p class="modal-error" id="modal-error" role="alert"></p>
+      <div class="modal-actions">
+        <button class="modal-button" id="cancel-modal" type="button">Cancelar</button>
+        <button class="modal-button modal-button-primary" type="submit">Salvar link</button>
+      </div>
+    </form>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/livros-literarios-objetivo.js" defer></script>
+</body>
+</html>
