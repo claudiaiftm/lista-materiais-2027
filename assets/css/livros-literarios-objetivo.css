@@ -58,6 +58,9 @@
     .book-card { display: grid; grid-template-columns: minmax(125px, 170px) 1fr; overflow: hidden; min-height: 270px; background: var(--white); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 26px rgba(30,55,46,.04); }
     .book-cover { position: relative; display: flex; min-height: 270px; flex-direction: column; justify-content: space-between; overflow: hidden; padding: 19px 15px; color: var(--green-dark); background: #dbe8f1; }
     .book-cover::after { position: absolute; right: -37px; bottom: -34px; width: 130px; height: 130px; border: 1px solid rgba(25,69,56,.25); border-radius: 50%; box-shadow: 0 0 0 18px rgba(25,69,56,.05), 0 0 0 38px rgba(25,69,56,.04); content: ""; }
+    .book-cover.has-image { padding: 0; background: #eef1ef; }
+    .book-cover.has-image::after { display: none; }
+    .cover-image { width: 100%; height: 100%; min-height: 270px; object-fit: cover; }
     .cover-caterpillar { background: #e5edb2; }
     .cover-girl { color: #513e52; background: #f2d8e6; }
     .cover-girl::after { border-color: rgba(81,62,82,.24); }
@@ -126,6 +129,7 @@
       .nav { min-height: 66px; }
       .book-card { grid-template-columns: 112px 1fr; min-height: 255px; }
       .book-cover { min-height: 255px; padding: 15px 11px; }
+      .cover-image { min-height: 255px; }
       .cover-title { font-size: 20px; }
       .book-info { padding: 16px 13px; }
       .book-info h3 { font-size: 16px; }
